@@ -29,21 +29,26 @@ In simple words, Cursor FOR LOOP is used to process multiple records without man
       
       END LOOP;
   
-END;
+ END;
+ 
+ Explanation:
+ 
+ - DECLARE: Declares the cursor.
+ 
+ - CURSOR: Defines the SELECT query.
+ 
+ - FOR: Starts the cursor FOR LOOP.
+ 
+ - record_variable: Automatically declared record variable that holds the current row.
+ 
+ - IN cursor_name: Specifies the cursor to process.
+ 
+ - LOOP: Starts the execution block.
+ 
+ - END LOOP: Ends the loop.
 
-Explanation:
 
-- DECLARE: Declares the cursor.
+You can also write a Cursor FOR LOOP without separately declaring a cursor.
 
-- CURSOR: Defines the SELECT query.
-
-- FOR: Starts the cursor FOR LOOP.
-
-- record_variable: Automatically declared record variable that holds the current row.
-
-- IN cursor_name: Specifies the cursor to process.
-
-- LOOP: Starts the execution block.
-
-- END LOOP: Ends the loop.
+This is called an implicit cursor FOR LOOP (more precisely, a cursor FOR LOOP using an inline SELECT query).
 
